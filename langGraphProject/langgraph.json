@@ -1,0 +1,25 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "day10_interrupt&time_travel_basic": "./day10_interrupt&time_travel_basic.py:graph",
+    "day10_time_travel_apply1": "./day10_time_travel_apply1.py:graph",
+    "day10_time_travel_fork": "./day10_time_travel_fork.py:graph",
+    "day10_time_travel_replay": "./day10_time_travel_replay.py:graph",
+    "day11_time_travel_1_history_resume": "./day11_time_travel_1_history_resume.py:graph",
+    "day1_flow": "./day1_flow.py:graph",
+    "day1_flow2": "./day1_flow2.py:graph",
+    "day2_flow3": "./day2_flow3.py:graph",
+    "day2_flow_multiple": "./day2_flow_multiple.py:graph",
+    "day4_loop": "./day4_loop.py:graph",
+    "day5_combine_langchain": "./day5_combine_langchain.py:graph",
+    "day8_memory": "./day8_memory.py:graph",
+    "day9_interrupt_basic": "./day9_interrupt_basic.py:graph",
+    "day9_interrupt_batch": "./day9_interrupt_batch.py:graph",
+    "day9_interrupt_batch_processing": "./day9_interrupt_batch_processing.py:graph",
+    "day9_interrupt_batch_processing2": "./day9_interrupt_batch_processing2.py:graph",
+    "day9_interrupt_loop_single": "./day9_interrupt_loop_single.py:graph"
+  },
+  "env": ".env"
+}
